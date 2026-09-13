@@ -7,3 +7,5 @@ This short project will:
 > - Clean a large dataset with over 50 years worth of entries
 > - analyse the trends within different aspects of the powerlifting data
 > - hypothesise and test several regression models for predicting a person's SBD total as a measurement of strength
+> - use feature engineering to adjust models as needed
+
